@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-PK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <link rel="icon" type="image/png" href="/favicon.png">
+<meta name="theme-color" content="#090d18" />
+  <title>PIXLUME Studio — Every Pixel, Perfected</title>
+  <meta name="description" content="PIXLUME Studio is a free AI image enhancer. Upscale photos, artwork and designs to high resolution with easy, private, browser-based image processing." />
+  <meta property="og:title" content="PIXLUME Studio — Every Pixel, Perfected" />
+<meta property="og:description" content="Enhance and upscale your photos and designs with PIXLUME Studio." />
+<meta property="og:type" content="website" />
+<meta name="author" content="Faizan Khokhar" />
+<meta name="keywords" content="free AI image upscaler, image enhancer, photo enhancement, 4K image upscaler, 8K image upscaler, PIXLUME Studio, Faizan Khokhar" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://YOUR-DOMAIN.com/" /></head>
+<body>
+  <div id="app">
+    <header class="topbar">
+  
+<a class="brand" href="index.html">
+  <img src="/logo.png" alt="PIXLUME Studio Logo" class="brand-logo">
+  <span>PIXLUME<span class="brand-ai"> Studio</span></span>
+</a>
+
+      <nav><a href="#workspace">Upscaler</a><a href="#how">How it works</a><span class="privacy-pill">● Private processing</span></nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span></span> PIXLUME STUDIO</div>
+        <h1>Every detail.<br><span><h1>Bring every pixel<br><span>to life.</span></h1>.</span></h1>
+        <p class="hero-copy">Transform photos, artwork and designs into sharper, high-resolution images — right in your browser. Your files stay on your device.</p>
+        <p class="hero-tagline">Precision. Quality. Creativity.</p>
+        <div class="hero-points"><span>✦ Free to use</span><span>◈ No account needed</span><span>⌁ Private by design</span></div>
+      </section>
+
+      <section class="workspace panel" id="workspace">
+        <div class="panel-heading">
+          <div><div class="section-kicker">WORKSPACE</div><h2>Image upscaler</h2></div>
+          <div class="engine-chip"><span class="pulse"></span> Browser AI engine</div>
+        </div>
+        <div class="dropzone" id="dropzone">
+          <input id="fileInput" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+          <div class="upload-icon">↑</div>
+          <h3>Drop your image here</h3>
+          <p>or <button class="text-button" id="browseBtn">browse files</button></p>
+          <small>PNG, JPG or WebP · Your image never leaves this device</small>
+        </div>
+        <div class="editor hidden" id="editor">
+          <div class="preview-wrap">
+            <div class="preview-head"><span>IMAGE PREVIEW</span><button id="removeBtn" class="quiet-button">Remove image ×</button></div>
+            <div class="preview-stage"><img id="preview" alt="Selected image preview"></div>
+            <div class="file-meta" id="fileMeta"></div>
+          </div>
+          <div class="controls">
+            <div class="control-block">
+              <label>OUTPUT RESOLUTION</label>
+              <div class="resolution-grid">
+                <button class="resolution" data-size="2048">2K</button>
+                <button class="resolution active" data-size="3840">4K</button>
+                <button class="resolution" data-size="6144">6K</button>
+                <button class="resolution" data-size="7680">8K</button>
+              </div>
+              <p class="hint">Target long-edge resolution. AI model enhances at 4×, then scales to the selected size.</p>
+            </div>
+            <div class="control-block">
+              <label>AI MODEL</label>
+              <div class="model-card"><div class="model-icon">✧</div><div><strong>Real-ESRGAN General ×4</strong><small>For photos, graphics and everyday images</small></div><span class="model-tag">AI</span></div>
+            </div>
+            <div class="control-block">
+              <label>EXPORT FORMAT</label>
+              <div class="format-row"><button class="format active" data-format="image/png">PNG</button><button class="format" data-format="image/jpeg">JPG</button><button class="format" data-format="image/webp">WebP</button></div>
+            </div>
+            <button class="primary-button" id="upscaleBtn" disabled><span>✦</span> Start AI Upscaling</button>
+            <div class="progress hidden" id="progress"><div class="progress-top"><span id="progressText">Preparing AI engine…</span><span id="progressPct">0%</span></div><div class="progress-track"><div id="progressBar"></div></div></div>
+            <p class="status" id="status">Choose an image to begin.</p>
+          </div>
+        </div>
+        <div class="result hidden" id="result">
+          <div class="result-heading"><div><div class="section-kicker">COMPLETE</div><h3>Your enhanced image is ready</h3></div><button class="download-button" id="downloadBtn">↓ Download image</button></div>
+          <div class="result-image"><img id="resultPreview" alt="AI upscaled result"></div>
+          <div class="result-meta" id="resultMeta"></div>
+        </div>
+      </section>
+
+      <section class="how" id="how">
+        <div class="section-kicker">MADE FOR CREATORS</div><h2>Professional results.<br><span>Simple workflow.</span></h2>
+        <div class="feature-grid">
+          <article><div class="feature-icon">✧</div><h3>AI detail recovery</h3><p>Real-ESRGAN enhances edges, textures and perceived detail using a trained super-resolution model.</p></article>
+          <article><div class="feature-icon">⌑</div><h3>Private processing</h3><p>Image processing happens locally in your browser. No image upload or account required.</p></article>
+          <article><div class="feature-icon">⇧</div><h3>High-resolution export</h3><p>Choose a target long edge up to 8K, subject to your device memory and browser limits.</p></article>
+        </div>
+      </section>
+    </main>
+<section class="owner-profile">
+  <h2>About the Founder</h2>
+  <h3>Faizan Khokhar</h3>
+  <p>Founder & CEO of PIXLUME Studio</p>
+  <p>Professional Graphic Designer with 5 Years of Experience.</p>
+  <p>Location: Multan, Pakistan</p>
+  <p>Contact: 0303-6276134</p>
+</section>
+
+    <footer><span class="brand"><span class="brand-mark">✦</span> UltraPixel<span class="brand-ai"> AI</span></span><span>Free to use · Images processed on your device</span><span>Built for creators</span></footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
