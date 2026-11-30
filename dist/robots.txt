@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ultra-pixel-ai-cyan.vercel.app/sitemap.xml
