@@ -64,3 +64,33 @@ footer{border-top:1px solid #ffffff12;padding:25px max(5vw,24px);display:flex;ju
   gap: 10px;
   text-decoration: none;
 }
+.faq-section {
+  max-width: 850px;
+  margin: 60px auto;
+  padding: 30px 20px;
+  color: #ffffff;
+}
+
+.faq-section h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.faq-section details {
+  background: #151923;
+  border: 1px solid #303746;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 12px;
+}
+
+.faq-section summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.faq-section details p {
+  color: #b8c0ce;
+  margin-top: 12px;
+  line-height: 1.6;
+}
