@@ -343,7 +343,7 @@ async function runTile(sess, tile) {
 // ------------------------------------
 
 async function upscaleTiled(sess, image, targetSize) {
-  const tileSize = 256;
+  const tileSize = 484;
   const overlap = 16;
   const scale = 4;
 
