@@ -1,2 +1,4 @@
 
 public/models/gfpgan.onnx
+
+dist/models/*.onnx
