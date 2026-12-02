@@ -2,10 +2,6 @@ import "./style.css";
 
 import * as ort from "onnxruntime-web/webgpu";
 import * as ortWasm from "onnxruntime-web";
-ortWasm.env.wasm.wasmPaths =
-  "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/";
-
-ortWasm.env.wasm.numThreads = 1;
 
 const $ = (id) => document.getElementById(id);
 const fileInput = $("fileInput"), dropzone = $("dropzone"), editor = $("editor");
