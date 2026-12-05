@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
@@ -305,6 +306,7 @@ button { font: inherit; cursor: pointer; }
   border-radius: 12px;
   background: #07080d;
   user-select: none;
+  touch-action: none;
 }
 
 .preview-wrap img {
@@ -476,8 +478,6 @@ button { font: inherit; cursor: pointer; }
   margin-top: 4px;
 }
 
-/* CREATOR INFORMATION */
-
 .owner-section {
   margin: 30px 0 45px;
   padding: 30px;
@@ -523,9 +523,7 @@ button { font: inherit; cursor: pointer; }
   margin-bottom: 8px;
 }
 
-.owner-details b {
-  font-size: 13px;
-}
+.owner-details b { font-size: 13px; }
 
 .contact-link {
   display: inline-block;
@@ -539,11 +537,7 @@ button { font: inherit; cursor: pointer; }
   font-weight: 700;
 }
 
-.contact-link:hover {
-  background: rgba(216,183,121,.1);
-}
-
-/* FOOTER */
+.contact-link:hover { background: rgba(216,183,121,.1); }
 
 .site-footer {
   display: flex;
